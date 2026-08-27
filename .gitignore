@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build and test output
+frontend/dist/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+frontend/.vite/
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Logs and runtime files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tooling and editor state
+.vscode/
+.idea/
+*.tsbuildinfo
+
+# Operating system files
+.DS_Store
+Thumbs.db

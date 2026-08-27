@@ -1,0 +1,14 @@
+# Apply at the hosting edge after substituting only approved HTTPS origins.
+default-src 'self';
+base-uri 'self';
+object-src 'none';
+frame-ancestors 'none';
+form-action 'self';
+script-src 'self';
+style-src 'self';
+img-src 'self' data:;
+font-src 'self';
+connect-src 'self' https://api.example.invalid;
+frame-src 'none';
+upgrade-insecure-requests;
+# Add a selected payment-provider origin to frame-src and connect-src only after U5 publishes the approved handoff contract.
